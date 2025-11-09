@@ -1,0 +1,216 @@
+lehrgang:
+    type: Book
+    title: Amateurfunk-Lehrgang für das Amateurfunkzeugnis Klasse E
+    author: E. K. W. Moltrecht
+    edition: 10
+    publisher: vth
+    date: 2021
+
+kxl:
+    type: Web
+    title: KIRCHHOFFsche Gesetze
+    author: Autor(inn)engruppe LEIFIphysik
+    url: {
+        value: https://www.leifiphysik.de/elektrizitaetslehre/komplexere-schaltkreise/grundwissen/kirchhoffsche-gesetze,
+        date: 2025-09-17
+    }
+
+knoten:
+    type: Web
+    title: Verzweigte elektrische Stromkreise
+    author: M. A. Rundel et al.
+    url: {
+        value: https://physikbuch.schule/multiloop-circuits.html,
+        date: 2025-10-01
+    }
+
+nodal-analysis:
+    type: Web
+    title: Solving Circuits
+    author: ["M. Horowitz", "J. Plummer", "R. Howe"]
+    url: {
+        value: https://web.stanford.edu/class/archive/engr/engr40m.1178/slides_sp17/lecture05.pdf,
+        date: 2025-10-01
+    }
+
+schritt:
+    type: Web
+    title: Methode der kleinen Schritte
+    author: Autor(inn)engruppe LEIFIphysik
+    url: {
+        value: https://www.leifiphysik.de/tipps-und-tricks/allgemeines-und-hilfsmittel/ausblick/methode-der-kleinen-schritte,
+        date: 2025-09-21
+    }
+
+induktion:
+    type: Web
+    title: Selbstinduktion
+    author: D. Heidorn
+    url: {
+        value: http://www.dieter-heidorn.de/Physik/SS/K08_Induktion/K6_Selbstinduktion/K6_Selbstinduktion.html,
+        date: 2025-10-03
+    }
+
+aeq-am:
+    type: Web
+    title: Einfacher AM-Modulator
+    author: A. Egger
+    url: {
+        value: https://www.aeq-web.com/grundlagen-amplituden-modulation-und-modulator-schaltung-fuer-das-projekt-mittelwellen-sender/,
+        date: 2025-09-23
+    }
+
+darc:
+    type: Web
+    title: "DARC-Online-Lehrgang Technik Klasse A Kapitel 12: Modulation und Demodulation"
+    author: E. K. W. Moltrecht
+    url: {
+        value: https://www.darc.de/der-club/referate/ajw/lehrgang-ta/a12/,
+        date: 2025-09-23
+    }
+
+thevenin:
+    type: Web
+    title: How to Use Thevenin's Theorem
+    author: T. R. Kuphaldt
+    url: {
+        value: https://www.allaboutcircuits.com/textbook/direct-current/chpt-10/thevenins-theorem/,
+        date: 2025-09-22
+    }
+
+transistor: 
+    type: Web
+    title: BJT Circuits at DC
+    author: J. Stiles
+    url: {
+        value: https://www.ittc.ku.edu/~jstiles/312/handouts/section%205_4%20BJT%20Circuits%20at%20DC%20package.pdf,
+        date: 2025-09-26
+    }
+
+diode: 
+    type: Web
+    title: The Constant Voltage Drop (CVD) Model
+    author: J. Stiles
+    url: {
+        value: https://www.ittc.ku.edu/~jstiles/312/handouts/The%20Constant%20Voltage%20Drop%20Model.pdf,
+        date: 2025-10-21
+    }
+
+bc547:
+    type: Web
+    title: BC547 NPN Genaral Purpose Amplifier
+    author: Fairchild Semiconductor
+    url: {
+        value: https://www.alldatasheet.com/datasheet-pdf/view/50732/FAIRCHILD/BC547B.html,
+        date: 2025-09-26
+    }
+
+1n4148:
+    type: Web
+    title: 1N4148 Small Signal Diode
+    author: Fairchild Semiconductor
+    url: {
+        value: https://www.alldatasheet.com/datasheet-pdf/view/51381/FAIRCHILD/1N4148.html,
+        date: 2025-10-03
+    }
+
+dm-schaltung: 
+    type: Web
+    title: Practical Circuit Design with Discrete Analog Components
+    author: R. P. Kessler
+    url: {
+        value: https://rkessler.com/UCI/StudyGroup/Lessons/Lesson12/Radio/4-AM%20Demodulation%20%20Ver%204.pdf,
+        date: 2025-10-11
+    }
+
+dm-schritte:
+    type: Web
+    title: AM Demodulator
+    author: C. Loullingen
+    url: {
+        value: https://www.loullingen.lu/unterrichtsunterlagen/TROAU_T2EC/TROAU%20T2EC%20LOUCL%2012%20AM%20Demodulator.pdf,
+        date: 2025-10-19
+    }
+
+am-formel:
+    type: Web
+    title: Amplitude Modulation
+    author: Dr. S. A. Tretter
+    url: {
+        value: https://user.eng.umd.edu/~tretter/commlab/c6713slides/ch5.pdf,
+        date: 2025-10-19
+    }
+
+oszilloskop:
+    type: Web
+    title: Das Oszilloskop
+    author: Y. O. Deniz
+    url: {
+        value: https://www.oszilloskope.net/downloads/Arbeitsblatt_Loesung.pdf,
+        date: 2025-11-05
+    }
+
+bjt-models:
+    type: Web
+    title: Ersatzschaltungen des Bipolartransistors
+    author: Johann Dirry
+    url: {
+        value: https://de.wikipedia.org/wiki/Ersatzschaltungen_des_Bipolartransistors,
+        date: 2025-11-06
+    }
+
+diode-real:
+    type: Web
+    title: The Junction Diode Equation
+    author: J. Stiles
+    url: {
+        value: https://www.ittc.ku.edu/~jstiles/312/handouts/PN%20Junction%20Diode%20Equation.pdf,
+        date: 2025-11-06
+    }
+
+colpitt:
+    type: Web
+    title: Der Colpitts Oszillator
+    author: A. Egger
+    url: {
+        value: https://www.aeq-web.com/projekt-mittelwellen-sender-grundlagen-colpitts-oszillator/,
+        date: 2025-11-07
+    }
+
+nfgen:
+    type: Entry
+    title: 4) Single Transistor Sine Wave Generator
+    author: S. Majumdar,
+    parent: {
+        type: Web,
+        title: 9 Simple Sine Wave Generator Circuits Explored,
+        url: {
+            value: https://www.homemade-circuits.com/simple-sine-wave-generator-circuits/,
+            date: 2025-11-07
+        }
+    }
+    
+parasit: 
+    type: Web
+    title: Parasitäre Effekte von Bauelementen
+    author: J. Richter
+    url: {
+        value: https://service.projektlabor.tu-berlin.de/wordpress/derp/wp-content/uploads/sites/14/2015/12/parasitäre_Folien.pdf,
+        date: 2025-11-07
+    }
+
+spice:
+    type: Book
+    title: Electronic Circuit and System Simulation Methods
+    author: L. T. Pillage et al.
+    date: 1995-01-01
+    publisher: McGraw-Hill Inc.
+
+modulationen: 
+    type: Web
+    title: Modulation, Demodulation
+    author: T. Rottmayer
+    url: {
+        value: https://dh2mic.darc.de/afu-kurs/pdffiles/modulation.pdf,
+        date: 2025-11-07
+    }
